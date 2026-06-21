@@ -1023,7 +1023,7 @@ function Home() {
 const LearningPathDisplay = ({ steps, skills, goal, metadata }) => (
   <div style={{
     marginTop: "2rem",
-    background: ""#f8fafc"",
+    background: "#f8fafc",
     padding: "2rem",
     borderRadius: "15px",
     border: "1px solid #e2e8f0",
@@ -2043,7 +2043,7 @@ function App() {
         <Router>
           <div style={{
             minHeight: "100vh",
-            backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500' viewBox='0 0 500 500'%3E%3Ccircle cx='100' cy='100' r='0.8' fill='%23fff' opacity='0.6' /%3E%3Ccircle cx='400' cy='150' r='0.8' fill='%23fff' opacity='0.9' /%3E%3Ccircle cx='250' cy='400' r='0.8' fill='%23fff' opacity='0.9' /%3E%3C/svg%3E\"), "#f8fafc"",
+            backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500' viewBox='0 0 500 500'%3E%3Ccircle cx='100' cy='100' r='0.8' fill='%23fff' opacity='0.6' /%3E%3Ccircle cx='400' cy='150' r='0.8' fill='%23fff' opacity='0.9' /%3E%3Ccircle cx='250' cy='400' r='0.8' fill='%23fff' opacity='0.9' /%3E%3C/svg%3E\")",
             backgroundRepeat: "repeat, no-repeat",
             backgroundSize: "500px 500px, cover"
           }}>
