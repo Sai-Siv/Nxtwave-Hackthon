@@ -167,7 +167,7 @@ const MyLearning = () => {
 
   if (loading) {
     return (
-      <div style={{ padding: '2rem', textAlign: 'center', color: 'white' }}>
+      <div style={{ padding: '2rem', textAlign: 'center', color: '#1e293b' }}>
         <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>📚</div>
         <div>Loading your learning paths...</div>
       </div>
@@ -198,7 +198,7 @@ const MyLearning = () => {
       padding: '2rem',
       maxWidth: '1400px',
       margin: '0 auto',
-      color: 'white'
+      color: '#1e293b'
     }}>
       {/* Header */}
       <div style={{ marginBottom: '2rem' }}>
@@ -212,7 +212,7 @@ const MyLearning = () => {
         }}>
           📚 My Learning Paths
         </h1>
-        <p style={{ color: '#a0a0a0', fontSize: '1.1rem' }}>
+        <p style={{ color: '#64748b', fontSize: '1.1rem' }}>
           Track your progress and complete your learning goals
         </p>
       </div>
@@ -254,7 +254,7 @@ const MyLearning = () => {
         }}>
           <div style={{ fontSize: '4rem', marginBottom: '1rem' }}>🎯</div>
           <h2 style={{ marginBottom: '1rem', fontSize: '1.5rem' }}>No Learning Paths Yet</h2>
-          <p style={{ color: '#a0a0a0', marginBottom: '2rem', fontSize: '1.1rem' }}>
+          <p style={{ color: '#64748b', marginBottom: '2rem', fontSize: '1.1rem' }}>
             Generate your first learning path to get started!
           </p>
           <a
@@ -263,7 +263,7 @@ const MyLearning = () => {
               display: 'inline-block',
               padding: '1rem 2rem',
               backgroundColor: '#667eea',
-              color: 'white',
+              color: '#1e293b',
               textDecoration: 'none',
               borderRadius: '10px',
               fontWeight: 'bold',
@@ -313,14 +313,14 @@ const MyLearning = () => {
             </div>
 
             <div style={{ marginLeft: 'auto', display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
-              <span style={{ color: '#a0a0a0', fontSize: '0.9rem' }}>Sort by:</span>
+              <span style={{ color: '#64748b', fontSize: '0.9rem' }}>Sort by:</span>
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
                 style={{
                   padding: '0.5rem 1rem',
                   backgroundColor: 'rgba(255, 255, 255, 0.1)',
-                  color: 'white',
+                  color: '#1e293b',
                   border: '1px solid rgba(255, 255, 255, 0.2)',
                   borderRadius: '8px',
                   cursor: 'pointer',
@@ -354,7 +354,7 @@ const MyLearning = () => {
             <div style={{
               textAlign: 'center',
               padding: '3rem',
-              color: '#a0a0a0',
+              color: '#64748b',
               backgroundColor: 'rgba(255, 255, 255, 0.05)',
               borderRadius: '15px'
             }}>
@@ -407,7 +407,7 @@ const StatCard = ({ icon, label, value, color }) => (
   }}
   >
     <div style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>{icon}</div>
-    <div style={{ color: '#a0a0a0', fontSize: '0.9rem', marginBottom: '0.3rem' }}>{label}</div>
+    <div style={{ color: '#64748b', fontSize: '0.9rem', marginBottom: '0.3rem' }}>{label}</div>
     <div style={{ fontSize: '1.8rem', fontWeight: 'bold', color }}>{value}</div>
   </div>
 );
@@ -507,7 +507,7 @@ const PathCard = ({ path, onSelect, onDelete }) => {
         fontSize: '1.3rem',
         marginBottom: '0.8rem',
         paddingRight: '2rem',
-        color: 'white'
+        color: '#1e293b'
       }}>
         {path.goal}
       </h3>
@@ -537,7 +537,7 @@ const PathCard = ({ path, onSelect, onDelete }) => {
         {path.skills.length > 3 && (
           <span style={{
             padding: '0.3rem 0.8rem',
-            color: '#a0a0a0',
+            color: '#64748b',
             fontSize: '0.85rem'
           }}>
             +{path.skills.length - 3} more
@@ -553,7 +553,7 @@ const PathCard = ({ path, onSelect, onDelete }) => {
           marginBottom: '0.5rem',
           fontSize: '0.9rem'
         }}>
-          <span style={{ color: '#a0a0a0' }}>Progress</span>
+          <span style={{ color: '#64748b' }}>Progress</span>
           <span style={{ color: progressColor, fontWeight: 'bold' }}>
             {path.progressPercentage}%
           </span>
@@ -579,7 +579,7 @@ const PathCard = ({ path, onSelect, onDelete }) => {
         display: 'flex',
         justifyContent: 'space-between',
         fontSize: '0.85rem',
-        color: '#a0a0a0'
+        color: '#64748b'
       }}>
         <span>
           {path.completedCount}/{path.totalSteps} steps
@@ -631,7 +631,7 @@ const PathDetailModal = ({ path, onClose, onToggleStep, onDelete }) => {
             right: '1.5rem',
             backgroundColor: 'transparent',
             border: 'none',
-            color: 'white',
+            color: '#1e293b',
             fontSize: '1.5rem',
             cursor: 'pointer',
             opacity: 0.7,
@@ -648,7 +648,7 @@ const PathDetailModal = ({ path, onClose, onToggleStep, onDelete }) => {
           fontSize: '2rem',
           marginBottom: '1rem',
           paddingRight: '3rem',
-          color: 'white'
+          color: '#1e293b'
         }}>
           {path.goal}
         </h2>
@@ -689,7 +689,7 @@ const PathDetailModal = ({ path, onClose, onToggleStep, onDelete }) => {
             justifyContent: 'space-between',
             marginBottom: '1rem'
           }}>
-            <span style={{ color: '#a0a0a0' }}>Overall Progress</span>
+            <span style={{ color: '#64748b' }}>Overall Progress</span>
             <span style={{
               color: path.progressPercentage === 100 ? '#43e97b' : '#4facfe',
               fontWeight: 'bold',
@@ -717,7 +717,7 @@ const PathDetailModal = ({ path, onClose, onToggleStep, onDelete }) => {
           <div style={{
             marginTop: '0.8rem',
             fontSize: '0.9rem',
-            color: '#a0a0a0',
+            color: '#64748b',
             textAlign: 'center'
           }}>
             {path.completedCount} of {path.totalSteps} steps completed
@@ -728,7 +728,7 @@ const PathDetailModal = ({ path, onClose, onToggleStep, onDelete }) => {
         <h3 style={{
           fontSize: '1.3rem',
           marginBottom: '1rem',
-          color: 'white'
+          color: '#1e293b'
         }}>
           📋 Learning Steps
         </h3>
@@ -780,7 +780,7 @@ const PathDetailModal = ({ path, onClose, onToggleStep, onDelete }) => {
                   marginTop: '2px',
                   transition: 'all 0.2s'
                 }}>
-                  {isCompleted && <span style={{ color: 'white', fontSize: '0.9rem' }}>✓</span>}
+                  {isCompleted && <span style={{ color: '#1e293b', fontSize: '0.9rem' }}>✓</span>}
                 </div>
 
                 {/* Step content */}
@@ -842,7 +842,7 @@ const PathDetailModal = ({ path, onClose, onToggleStep, onDelete }) => {
             style={{
               padding: '0.8rem 2rem',
               backgroundColor: '#667eea',
-              color: 'white',
+              color: '#1e293b',
               border: 'none',
               borderRadius: '10px',
               cursor: 'pointer',
@@ -887,10 +887,10 @@ const DeleteConfirmModal = ({ onConfirm, onCancel }) => (
     onClick={(e) => e.stopPropagation()}
     >
       <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>⚠️</div>
-      <h3 style={{ color: 'white', marginBottom: '1rem', fontSize: '1.5rem' }}>
+      <h3 style={{ color: '#1e293b', marginBottom: '1rem', fontSize: '1.5rem' }}>
         Delete Learning Path?
       </h3>
-      <p style={{ color: '#a0a0a0', marginBottom: '2rem', lineHeight: '1.6' }}>
+      <p style={{ color: '#64748b', marginBottom: '2rem', lineHeight: '1.6' }}>
         This action cannot be undone. All your progress on this path will be permanently deleted.
       </p>
       <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center' }}>
@@ -899,7 +899,7 @@ const DeleteConfirmModal = ({ onConfirm, onCancel }) => (
           style={{
             padding: '0.8rem 1.5rem',
             backgroundColor: 'rgba(255, 255, 255, 0.1)',
-            color: 'white',
+            color: '#1e293b',
             border: '1px solid rgba(255, 255, 255, 0.2)',
             borderRadius: '10px',
             cursor: 'pointer',
@@ -916,7 +916,7 @@ const DeleteConfirmModal = ({ onConfirm, onCancel }) => (
           style={{
             padding: '0.8rem 1.5rem',
             backgroundColor: '#ff6b6b',
-            color: 'white',
+            color: '#1e293b',
             border: 'none',
             borderRadius: '10px',
             cursor: 'pointer',

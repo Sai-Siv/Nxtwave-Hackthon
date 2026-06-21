@@ -151,7 +151,7 @@ class ErrorBoundary extends React.Component {
             onClick={() => window.location.reload()}
             style={{
               padding: "10px 20px",
-              backgroundColor: "#3c1a6b",
+              backgroundColor: "#4f46e5",
               color: "white",
               border: "none",
               borderRadius: "6px",
@@ -182,7 +182,7 @@ const LoadingSpinner = ({ message = "Loading..." }) => (
       width: "40px",
       height: "40px",
       border: "4px solid #f3f3f3",
-      borderTop: "4px solid #3c1a6b",
+      borderTop: "4px solid #4f46e5",
       borderRadius: "50%",
       animation: "spin 1s linear infinite",
       marginBottom: "15px"
@@ -291,31 +291,31 @@ const SignIn = () => {
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
-      background: "radial-gradient(ellipse at center, #0a0a1a 0%, #0f0a1f 50%, #000000 100%)",
+      background: ""#f8fafc"",
 
     }}>
       <div style={{
         width: "100%",
         maxWidth: "400px",
-        backgroundColor: "rgba(0, 0, 0, 0.8)",
+        backgroundColor: "#ffffff",
         padding: "3rem",
         borderRadius: "20px",
-        boxShadow: "0 10px 40px rgba(0, 0, 0, 0.6), 0 0 50px rgba(60,26,107, 0.3)",
-        border: "1px solid rgba(60,26,107, 0.4)"
+        boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)",
+        border: "1px solid #e2e8f0"
       }}>
         {/* Header */}
         <div style={{ textAlign: "center", marginBottom: "2rem" }}>
           <h1 style={{
-            color: "white",
+            color: "#1e293b",
             fontSize: "2.5rem",
             margin: "0 0 0.5rem 0",
-            textShadow: "0 0 20px rgba(60,26,107, 0.8)",
+            textShadow: "none",
             fontFamily: "'Poppins', sans-serif"
           }}>
             🎯 PathFlow
           </h1>
           <p style={{
-            color: "#a0a0a0",
+            color: "#64748b",
             margin: 0,
             fontSize: "1.1rem"
           }}>
@@ -327,18 +327,18 @@ const SignIn = () => {
         <div style={{ textAlign: "center", marginBottom: "2rem" }}>
           <div style={{
             display: "inline-flex",
-            backgroundColor: "rgba(60,26,107, 0.2)",
+            backgroundColor: "#e2e8f0",
             borderRadius: "25px",
             padding: "4px",
-            border: "1px solid rgba(60,26,107, 0.3)"
+            border: "1px solid #e2e8f0"
           }}>
             <button
               type="button"
               onClick={() => setIsLogin(true)}
               style={{
                 padding: "8px 20px",
-                backgroundColor: isLogin ? "#3c1a6b" : "transparent",
-                color: "white",
+                backgroundColor: isLogin ? "#4f46e5" : "transparent",
+                color: (!isLogin ? "#1e293b" : "white"),
                 border: "none",
                 borderRadius: "20px",
                 cursor: "pointer",
@@ -353,8 +353,8 @@ const SignIn = () => {
               onClick={() => setIsLogin(false)}
               style={{
                 padding: "8px 20px",
-                backgroundColor: !isLogin ? "#3c1a6b" : "transparent",
-                color: "white",
+                backgroundColor: !isLogin ? "#4f46e5" : "transparent",
+                color: (isLogin ? "#1e293b" : "white"),
                 border: "none",
                 borderRadius: "20px",
                 cursor: "pointer",
@@ -375,7 +375,7 @@ const SignIn = () => {
               <div style={{ marginBottom: "1.5rem" }}>
                 <label style={{
                   display: "block",
-                  color: "white",
+                  color: "#1e293b",
                   marginBottom: "0.5rem",
                   fontWeight: "bold"
                 }}>
@@ -393,22 +393,22 @@ const SignIn = () => {
                     width: "100%",
                     padding: "12px 16px",
                     borderRadius: "10px",
-                    border: "1px solid rgba(60,26,107, 0.5)",
-                    backgroundColor: "rgba(0, 0, 0, 0.7)",
-                    color: "white",
+                    border: "1px solid #cbd5e1",
+                    backgroundColor: "#ffffff",
+                    color: "#1e293b",
                     fontSize: "1rem",
                     boxSizing: "border-box",
                     transition: "border-color 0.3s ease"
                   }}
-                  onFocus={(e) => e.target.style.borderColor = "#3c1a6b"}
-                  onBlur={(e) => e.target.style.borderColor = "rgba(60,26,107, 0.5)"}
+                  onFocus={(e) => e.target.style.borderColor = "#4f46e5"}
+                  onBlur={(e) => e.target.style.borderColor = "#cbd5e1"}
                 />
               </div>
 
               <div style={{ marginBottom: "1.5rem" }}>
                 <label style={{
                   display: "block",
-                  color: "white",
+                  color: "#1e293b",
                   marginBottom: "0.5rem",
                   fontWeight: "bold"
                 }}>
@@ -426,15 +426,15 @@ const SignIn = () => {
                     width: "100%",
                     padding: "12px 16px",
                     borderRadius: "10px",
-                    border: "1px solid rgba(60,26,107, 0.5)",
-                    backgroundColor: "rgba(0, 0, 0, 0.7)",
-                    color: "white",
+                    border: "1px solid #cbd5e1",
+                    backgroundColor: "#ffffff",
+                    color: "#1e293b",
                     fontSize: "1rem",
                     boxSizing: "border-box",
                     transition: "border-color 0.3s ease"
                   }}
-                  onFocus={(e) => e.target.style.borderColor = "#3c1a6b"}
-                  onBlur={(e) => e.target.style.borderColor = "rgba(60,26,107, 0.5)"}
+                  onFocus={(e) => e.target.style.borderColor = "#4f46e5"}
+                  onBlur={(e) => e.target.style.borderColor = "#cbd5e1"}
                 />
               </div>
             </>
@@ -444,7 +444,7 @@ const SignIn = () => {
               <div style={{ marginBottom: "1.5rem" }}>
                 <label style={{
                   display: "block",
-                  color: "white",
+                  color: "#1e293b",
                   marginBottom: "0.5rem",
                   fontWeight: "bold"
                 }}>
@@ -462,22 +462,22 @@ const SignIn = () => {
                     width: "100%",
                     padding: "12px 16px",
                     borderRadius: "10px",
-                    border: "1px solid rgba(60,26,107, 0.5)",
-                    backgroundColor: "rgba(0, 0, 0, 0.7)",
-                    color: "white",
+                    border: "1px solid #cbd5e1",
+                    backgroundColor: "#ffffff",
+                    color: "#1e293b",
                     fontSize: "1rem",
                     boxSizing: "border-box",
                     transition: "border-color 0.3s ease"
                   }}
-                  onFocus={(e) => e.target.style.borderColor = "#3c1a6b"}
-                  onBlur={(e) => e.target.style.borderColor = "rgba(60,26,107, 0.5)"}
+                  onFocus={(e) => e.target.style.borderColor = "#4f46e5"}
+                  onBlur={(e) => e.target.style.borderColor = "#cbd5e1"}
                 />
               </div>
 
               <div style={{ marginBottom: "1.5rem" }}>
                 <label style={{
                   display: "block",
-                  color: "white",
+                  color: "#1e293b",
                   marginBottom: "0.5rem",
                   fontWeight: "bold"
                 }}>
@@ -495,22 +495,22 @@ const SignIn = () => {
                     width: "100%",
                     padding: "12px 16px",
                     borderRadius: "10px",
-                    border: "1px solid rgba(60,26,107, 0.5)",
-                    backgroundColor: "rgba(0, 0, 0, 0.7)",
-                    color: "white",
+                    border: "1px solid #cbd5e1",
+                    backgroundColor: "#ffffff",
+                    color: "#1e293b",
                     fontSize: "1rem",
                     boxSizing: "border-box",
                     transition: "border-color 0.3s ease"
                   }}
-                  onFocus={(e) => e.target.style.borderColor = "#3c1a6b"}
-                  onBlur={(e) => e.target.style.borderColor = "rgba(60,26,107, 0.5)"}
+                  onFocus={(e) => e.target.style.borderColor = "#4f46e5"}
+                  onBlur={(e) => e.target.style.borderColor = "#cbd5e1"}
                 />
               </div>
 
               <div style={{ marginBottom: "1.5rem" }}>
                 <label style={{
                   display: "block",
-                  color: "white",
+                  color: "#1e293b",
                   marginBottom: "0.5rem",
                   fontWeight: "bold"
                 }}>
@@ -528,22 +528,22 @@ const SignIn = () => {
                     width: "100%",
                     padding: "12px 16px",
                     borderRadius: "10px",
-                    border: "1px solid rgba(60,26,107, 0.5)",
-                    backgroundColor: "rgba(0, 0, 0, 0.7)",
-                    color: "white",
+                    border: "1px solid #cbd5e1",
+                    backgroundColor: "#ffffff",
+                    color: "#1e293b",
                     fontSize: "1rem",
                     boxSizing: "border-box",
                     transition: "border-color 0.3s ease"
                   }}
-                  onFocus={(e) => e.target.style.borderColor = "#3c1a6b"}
-                  onBlur={(e) => e.target.style.borderColor = "rgba(60,26,107, 0.5)"}
+                  onFocus={(e) => e.target.style.borderColor = "#4f46e5"}
+                  onBlur={(e) => e.target.style.borderColor = "#cbd5e1"}
                 />
               </div>
 
               <div style={{ marginBottom: "1.5rem" }}>
                 <label style={{
                   display: "block",
-                  color: "white",
+                  color: "#1e293b",
                   marginBottom: "0.5rem",
                   fontWeight: "bold"
                 }}>
@@ -561,22 +561,22 @@ const SignIn = () => {
                     width: "100%",
                     padding: "12px 16px",
                     borderRadius: "10px",
-                    border: "1px solid rgba(60,26,107, 0.5)",
-                    backgroundColor: "rgba(0, 0, 0, 0.7)",
-                    color: "white",
+                    border: "1px solid #cbd5e1",
+                    backgroundColor: "#ffffff",
+                    color: "#1e293b",
                     fontSize: "1rem",
                     boxSizing: "border-box",
                     transition: "border-color 0.3s ease"
                   }}
-                  onFocus={(e) => e.target.style.borderColor = "#3c1a6b"}
-                  onBlur={(e) => e.target.style.borderColor = "rgba(60,26,107, 0.5)"}
+                  onFocus={(e) => e.target.style.borderColor = "#4f46e5"}
+                  onBlur={(e) => e.target.style.borderColor = "#cbd5e1"}
                 />
               </div>
 
               <div style={{ marginBottom: "1.5rem" }}>
                 <label style={{
                   display: "block",
-                  color: "white",
+                  color: "#1e293b",
                   marginBottom: "0.5rem",
                   fontWeight: "bold"
                 }}>
@@ -594,15 +594,15 @@ const SignIn = () => {
                     width: "100%",
                     padding: "12px 16px",
                     borderRadius: "10px",
-                    border: "1px solid rgba(60,26,107, 0.5)",
-                    backgroundColor: "rgba(0, 0, 0, 0.7)",
-                    color: "white",
+                    border: "1px solid #cbd5e1",
+                    backgroundColor: "#ffffff",
+                    color: "#1e293b",
                     fontSize: "1rem",
                     boxSizing: "border-box",
                     transition: "border-color 0.3s ease"
                   }}
-                  onFocus={(e) => e.target.style.borderColor = "#3c1a6b"}
-                  onBlur={(e) => e.target.style.borderColor = "rgba(60,26,107, 0.5)"}
+                  onFocus={(e) => e.target.style.borderColor = "#4f46e5"}
+                  onBlur={(e) => e.target.style.borderColor = "#cbd5e1"}
                 />
               </div>
             </>
@@ -628,7 +628,7 @@ const SignIn = () => {
             style={{
               width: "100%",
               padding: "12px",
-              backgroundColor: loading ? "#6c757d" : "#3c1a6b",
+              backgroundColor: loading ? "#6c757d" : "#4f46e5",
               color: "white",
               border: "none",
               borderRadius: "10px",
@@ -636,17 +636,17 @@ const SignIn = () => {
               fontWeight: "bold",
               cursor: loading ? "not-allowed" : "pointer",
               transition: "all 0.3s ease",
-              boxShadow: "0 4px 15px rgba(60,26,107, 0.4)"
+              boxShadow: "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
             }}
             onMouseEnter={(e) => {
               if (!loading) {
-                e.target.style.backgroundColor = "#2d1554";
+                e.target.style.backgroundColor = "#4338ca";
                 e.target.style.transform = "translateY(-1px)";
               }
             }}
             onMouseLeave={(e) => {
               if (!loading) {
-                e.target.style.backgroundColor = "#3c1a6b";
+                e.target.style.backgroundColor = "#4f46e5";
                 e.target.style.transform = "translateY(0)";
               }
             }}
@@ -665,7 +665,7 @@ const SignIn = () => {
                 style={{
                   background: "none",
                   border: "none",
-                  color: "#3c1a6b",
+                  color: "#4f46e5",
                   textDecoration: "underline",
                   cursor: "pointer",
                   fontSize: "0.9rem"
@@ -678,13 +678,13 @@ const SignIn = () => {
             {/* Demo Credentials */}
             {showCredentials && (
               <div style={{
-                backgroundColor: "rgba(60,26,107, 0.2)",
+                backgroundColor: "#e2e8f0",
                 padding: "1.5rem",
                 borderRadius: "10px",
-                border: "1px solid rgba(60,26,107, 0.3)"
+                border: "1px solid #e2e8f0"
               }}>
                 <h4 style={{
-                  color: "white",
+                  color: "#1e293b",
                   margin: "0 0 1rem 0",
                   textAlign: "center"
                 }}>
@@ -700,15 +700,15 @@ const SignIn = () => {
                         alignItems: "center",
                         padding: "0.5rem",
                         marginBottom: "0.5rem",
-                        backgroundColor: "rgba(0, 0, 0, 0.5)",
+                        backgroundColor: "#f1f5f9",
                         borderRadius: "6px",
-                        color: "white"
+                        color: "#1e293b"
                       }}
                     >
                       <div>
                         <strong>{user.username}</strong> / {user.password}
                         <br />
-                        <span style={{ fontSize: "0.8rem", color: "#a0a0a0" }}>
+                        <span style={{ fontSize: "0.8rem", color: "#64748b" }}>
                           {user.name} - {user.email}
                         </span>
                       </div>
@@ -717,7 +717,7 @@ const SignIn = () => {
                         disabled={loading}
                         style={{
                           padding: "4px 8px",
-                          backgroundColor: loading ? "#6c757d" : "#3c1a6b",
+                          backgroundColor: loading ? "#6c757d" : "#4f46e5",
                           color: "white",
                           border: "none",
                           borderRadius: "4px",
@@ -773,11 +773,11 @@ const Navigation = () => {
 
   return (
     <nav style={{
-      backgroundColor: "rgba(0, 0, 0, 0.7)",
+      backgroundColor: "#ffffff",
       padding: "1rem 2rem",
       marginBottom: "2rem",
-      boxShadow: "0 2px 4px rgba(0,0,0,0.5), 0 0 20px rgba(60,26,107, 0.2)",
-      border: "1px solid rgba(60,26,107, 0.3)"
+      boxShadow: "0 1px 3px 0 rgba(0, 0, 0, 0.1)",
+      border: "1px solid #e2e8f0"
     }}>
       <div style={{
         maxWidth: "1200px",
@@ -788,19 +788,19 @@ const Navigation = () => {
       }}>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
         <Link to="/" style={{
-          color: "white",
+          color: "#1e293b",
           textDecoration: "none",
           fontSize: "1.5rem",
           fontWeight: "bold",
           fontFamily: 'Poppins',
-          textShadow: "0 0 10px rgba(60,26,107, 0.5)"
+          textShadow: "none"
         }}>
           🎯 PathFlow
         </Link>
         
         <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
           <Link to="/" style={{
-            color: "white",
+            color: "#1e293b",
             textDecoration: "none",
             marginRight: "1rem",
             padding: "0.5rem 1rem",
@@ -808,81 +808,81 @@ const Navigation = () => {
             transition: "background-color 0.3s",
             fontFamily: 'Poppins',
             fontWeight: "bold",
-            backgroundColor: "rgba(60,26,107, 0.3)",
-            border: "1px solid rgba(60,26,107, 0.4)"
+            backgroundColor: "#e2e8f0",
+            border: "1px solid #e2e8f0"
           }}>
             Home
           </Link>
           <Link to="/generate" style={{
-            color: "white",
+            color: "#1e293b",
             textDecoration: "none",
             padding: "0.5rem 1rem",
             borderRadius: "12px",
             transition: "background-color 0.3s",
             fontFamily: 'Poppins',
-            backgroundColor: "rgba(60,26,107, 0.3)",
+            backgroundColor: "#e2e8f0",
             fontWeight: "bold",
-            border: "1px solid rgba(60,26,107, 0.4)",
+            border: "1px solid #e2e8f0",
             marginRight: "1rem"
           }}>
             Generate Path
           </Link>
           
           <Link to="/dashboard" style={{
-            color: "white",
+            color: "#1e293b",
             textDecoration: "none",
             padding: "0.5rem 1rem",
             borderRadius: "12px",
             transition: "background-color 0.3s",
             fontFamily: 'Poppins',
-            backgroundColor: "rgba(60,26,107, 0.3)",
+            backgroundColor: "#e2e8f0",
             fontWeight: "bold",
-            border: "1px solid rgba(60,26,107, 0.4)",
+            border: "1px solid #e2e8f0",
             marginRight: "1rem"
           }}>
             📊 Dashboard
           </Link>
           
           <Link to="/my-learning" style={{
-            color: "white",
+            color: "#1e293b",
             textDecoration: "none",
             padding: "0.5rem 1rem",
             borderRadius: "12px",
             transition: "background-color 0.3s",
             fontFamily: 'Poppins',
-            backgroundColor: "rgba(60,26,107, 0.3)",
+            backgroundColor: "#e2e8f0",
             fontWeight: "bold",
-            border: "1px solid rgba(60,26,107, 0.4)",
+            border: "1px solid #e2e8f0",
             marginRight: "1rem"
           }}>
             📚 My Learning
           </Link>
           
           <Link to="/profile" style={{
-            color: "white",
+            color: "#1e293b",
             textDecoration: "none",
             padding: "0.5rem 1rem",
             borderRadius: "12px",
             transition: "background-color 0.3s",
             fontFamily: 'Poppins',
-            backgroundColor: "rgba(60,26,107, 0.3)",
+            backgroundColor: "#e2e8f0",
             fontWeight: "bold",
-            border: "1px solid rgba(60,26,107, 0.4)",
+            border: "1px solid #e2e8f0",
             marginRight: "1rem"
           }}>
             👤 Profile
           </Link>
           
           <Link to="/settings" style={{
-            color: "white",
+            color: "#1e293b",
             textDecoration: "none",
             padding: "0.5rem 1rem",
             borderRadius: "12px",
             transition: "background-color 0.3s",
             fontFamily: 'Poppins',
-            backgroundColor: "rgba(60,26,107, 0.3)",
+            backgroundColor: "#e2e8f0",
             fontWeight: "bold",
-            border: "1px solid rgba(60,26,107, 0.4)",
+            border: "1px solid #e2e8f0",
             marginRight: "1rem"
           }}>
             ⚙️ Settings
@@ -894,12 +894,12 @@ const Navigation = () => {
             alignItems: "center",
             gap: "1rem",
             padding: "0.5rem 1rem",
-            backgroundColor: "rgba(60,26,107, 0.2)",
+            backgroundColor: "#e2e8f0",
             borderRadius: "12px",
-            border: "1px solid rgba(60,26,107, 0.3)"
+            border: "1px solid #e2e8f0"
           }}>
             <span style={{
-              color: "white",
+              color: "#1e293b",
               fontFamily: 'Poppins',
               fontSize: "0.9rem"
             }}>
@@ -940,21 +940,21 @@ function Home() {
       justifyContent: "center",
       fontFamily: "Arial, sans-serif",
       padding: "2rem",
-      color: "white",
+      color: "#1e293b",
       textAlign: "center"
     }}>
       <div style={{
         maxWidth: "800px",
         padding: "3rem",
-        backgroundColor: "rgba(0, 0, 0, 0.7)",
+        backgroundColor: "#ffffff",
         borderRadius: "15px",
         backdropFilter: "blur(10px)",
-        boxShadow: "0 8px 32px rgba(0, 0, 0, 0.5), 0 0 50px rgba(60,26,107, 0.2)"
+        boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)"
       }}>
         <h1 style={{ 
           fontSize: "3rem", 
           marginBottom: "1rem",
-          textShadow: "2px 2px 4px rgba(0,0,0,0.5), 0 0 20px rgba(60,26,107, 0.5)"
+          textShadow: "none"
         }}>
           🎯 Welcome to PathFlow, {currentUser?.name}!
         </h1>
@@ -993,23 +993,23 @@ function Home() {
           onClick={() => navigate('/generate')}
           style={{
             padding: "1rem 2rem",
-            backgroundColor: "#3c1a6b",
+            backgroundColor: "#4f46e5",
             color: "white",
             border: "none",
             borderRadius: "50px",
             fontSize: "1.2rem",
             cursor: "pointer",
             transition: "all 0.3s ease",
-            boxShadow: "0 4px 15px rgba(60,26,107, 0.3), 0 0 30px rgba(60,26,107, 0.2)",
+            boxShadow: "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
             transform: "translateY(0)"
           }}
           onMouseEnter={(e) => {
             e.target.style.transform = "translateY(-2px)";
-            e.target.style.boxShadow = "0 6px 20px rgba(60,26,107, 0.5), 0 0 40px rgba(60,26,107, 0.3)";
+            e.target.style.boxShadow = "0 6px 20px #cbd5e1, 0 0 40px #e2e8f0";
           }}
           onMouseLeave={(e) => {
             e.target.style.transform = "translateY(0)";
-            e.target.style.boxShadow = "0 4px 15px rgba(60,26,107, 0.3), 0 0 30px rgba(60,26,107, 0.2)";
+            e.target.style.boxShadow = "0 4px 15px #e2e8f0, 0 0 30px #e2e8f0";
           }}
         >
           🚀 Start Your Journey
@@ -1023,11 +1023,11 @@ function Home() {
 const LearningPathDisplay = ({ steps, skills, goal, metadata }) => (
   <div style={{
     marginTop: "2rem",
-    background: "radial-gradient(ellipse at center, #0a0a1a 0%, #0f0a1f 35%, #000000 100%)",
+    background: ""#f8fafc"",
     padding: "2rem",
     borderRadius: "15px",
-    border: "1px solid rgba(60,26,107, 0.3)",
-    boxShadow: "0 4px 15px rgba(0,0,0,0.5), 0 0 30px rgba(60,26,107, 0.2)"
+    border: "1px solid #e2e8f0",
+    boxShadow: "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
   }}>
     <div style={{
       display: "flex",
@@ -1038,16 +1038,16 @@ const LearningPathDisplay = ({ steps, skills, goal, metadata }) => (
     }}>
       <h2 style={{ 
         margin: 0, 
-        color: "white",
+        color: "#1e293b",
         fontSize: "1.8rem",
-        textShadow: "0 0 10px rgba(60,26,107, 0.5)"
+        textShadow: "none"
       }}>
         📚 Your Learning Path
       </h2>
       {metadata && (
         <div style={{
           fontSize: "0.9rem",
-          color: "#a0a0a0",
+          color: "#64748b",
           textAlign: "right"
         }}>
           <div>Generated by: {
@@ -1062,13 +1062,13 @@ const LearningPathDisplay = ({ steps, skills, goal, metadata }) => (
     </div>
     
     <div style={{
-      backgroundColor: "rgba(0, 0, 0, 0.7)",
+      backgroundColor: "#ffffff",
       padding: "1.5rem",
       borderRadius: "10px",
       marginBottom: "1.5rem",
-      border: "1px solid rgba(60,26,107, 0.2)"
+      border: "1px solid #e2e8f0"
     }}>
-      <p style={{ margin: 0, color: "white" }}>
+      <p style={{ margin: 0, color: "#1e293b" }}>
         <strong>From:</strong> {skills} → <strong>To:</strong> {goal}
       </p>
     </div>
@@ -1078,11 +1078,11 @@ const LearningPathDisplay = ({ steps, skills, goal, metadata }) => (
         <div
           key={index}
           style={{
-            backgroundColor: "rgba(0, 0, 0, 0.7)",
+            backgroundColor: "#ffffff",
             padding: "1rem 1.5rem",
             marginBottom: "1rem",
             borderRadius: "10px",
-            border: "1px solid rgba(60,26,107, 0.2)",
+            border: "1px solid #e2e8f0",
             display: "flex",
             alignItems: "center",
             transition: "transform 0.2s ease, box-shadow 0.2s ease",
@@ -1090,7 +1090,7 @@ const LearningPathDisplay = ({ steps, skills, goal, metadata }) => (
           }}
           onMouseEnter={(e) => {
             e.currentTarget.style.transform = "translateX(5px)";
-            e.currentTarget.style.boxShadow = "0 4px 12px rgba(60,26,107, 0.3)";
+            e.currentTarget.style.boxShadow = "0 4px 12px #e2e8f0";
           }}
           onMouseLeave={(e) => {
             e.currentTarget.style.transform = "translateX(0)";
@@ -1100,7 +1100,7 @@ const LearningPathDisplay = ({ steps, skills, goal, metadata }) => (
           <div style={{
             width: "30px",
             height: "30px",
-            backgroundColor: "#3c1a6b",
+            backgroundColor: "#4f46e5",
             color: "white",
             borderRadius: "50%",
             display: "flex",
@@ -1109,11 +1109,11 @@ const LearningPathDisplay = ({ steps, skills, goal, metadata }) => (
             fontWeight: "bold",
             marginRight: "1rem",
             flexShrink: 0,
-            boxShadow: "0 0 15px rgba(60,26,107, 0.3)"
+            boxShadow: "0 1px 2px 0 rgba(0, 0, 0, 0.05)"
           }}>
             {index + 1}
           </div>
-          <span style={{ color: "white" }}>{parseMarkdown(step.replace(/^\d+\.\s*/, ''))}</span>
+          <span style={{ color: "#1e293b" }}>{parseMarkdown(step.replace(/^\d+\.\s*/, ''))}</span>
         </div>
       ))}
     </div>
@@ -1137,7 +1137,7 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
   // Colors
   const COLORS = {
     background: '#0a0a1a',
-    accent: '#3c1a6b',
+    accent: '#4f46e5',
     accentLight: '#6b4ba1',
     white: '#ffffff',
     gray: '#a0a0a0',
@@ -1487,10 +1487,10 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
       <div style={{
         padding: '2rem',
         textAlign: 'center',
-        color: '#a0a0a0',
+        color: '#64748b',
         backgroundColor: 'rgba(0, 0, 0, 0.7)',
         borderRadius: '10px',
-        border: '2px dashed rgba(60,26,107, 0.3)'
+        border: '2px dashed #e2e8f0'
       }}>
         <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>🗺️</div>
         <p>Generate a learning path first to create your roadmap!</p>
@@ -1504,8 +1504,8 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
       backgroundColor: 'rgba(0, 0, 0, 0.7)',
       padding: '2rem',
       borderRadius: '15px',
-      border: '1px solid rgba(60,26,107, 0.3)',
-      boxShadow: '0 4px 15px rgba(0,0,0,0.5), 0 0 30px rgba(60,26,107, 0.2)'
+      border: '1px solid #e2e8f0',
+      boxShadow: '0 4px 15px #f1f5f9, 0 0 30px #e2e8f0'
     }}>
       <div style={{
         display: 'flex',
@@ -1517,9 +1517,9 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
       }}>
         <h2 style={{
           margin: 0,
-          color: 'white',
+          color: '#1e293b',
           fontSize: '1.8rem',
-          textShadow: '0 0 10px rgba(60,26,107, 0.5)'
+          textShadow: 'none'
         }}>
           🗺️ Visual Roadmap
         </h2>
@@ -1530,15 +1530,15 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
             disabled={isGenerating}
             style={{
               padding: '10px 20px',
-              backgroundColor: isGenerating ? '#6c757d' : '#3c1a6b',
-              color: 'white',
+              backgroundColor: isGenerating ? '#6c757d' : '#4f46e5',
+              color: '#1e293b',
               border: 'none',
               borderRadius: '8px',
               cursor: isGenerating ? 'not-allowed' : 'pointer',
               fontSize: '1rem',
               fontWeight: 'bold',
               transition: 'all 0.3s ease',
-              boxShadow: '0 0 10px rgba(60,26,107, 0.3)'
+              boxShadow: '0 0 10px #e2e8f0'
             }}
           >
             {isGenerating ? '🔄 Generating...' : '🎨 Regenerate'}
@@ -1550,7 +1550,7 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
               style={{
                 padding: '10px 20px',
                 backgroundColor: '#28a745',
-                color: 'white',
+                color: '#1e293b',
                 border: 'none',
                 borderRadius: '8px',
                 cursor: 'pointer',
@@ -1580,7 +1580,7 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
           justifyContent: 'center',
           alignItems: 'center',
           height: '200px',
-          color: '#a0a0a0'
+          color: '#64748b'
         }}>
           <div style={{
             display: 'flex',
@@ -1592,7 +1592,7 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
               width: '40px',
               height: '40px',
               border: '4px solid #f3f3f3',
-              borderTop: '4px solid #3c1a6b',
+              borderTop: '4px solid #4f46e5',
               borderRadius: '50%',
               animation: 'spin 1s linear infinite'
             }} />
@@ -1604,10 +1604,10 @@ const RoadmapGenerator = ({ steps, skills, goal, onDownload }) => {
       <div style={{
         display: 'flex',
         justifyContent: 'center',
-        backgroundColor: 'rgba(0, 0, 0, 0.5)',
+        backgroundColor: '#f1f5f9',
         borderRadius: '10px',
         padding: '1rem',
-        border: '1px solid rgba(60,26,107, 0.2)'
+        border: '1px solid #e2e8f0'
       }}>
         <canvas
           ref={canvasRef}
@@ -1745,22 +1745,22 @@ function GeneratePathForm() {
       maxWidth: "1200px", // Increased width for roadmap
       margin: "0 auto",
       fontFamily: "Arial, sans-serif",
-      color: "white",
+      color: "#1e293b",
       minHeight: "100vh"
     }}>
       <div style={{
-        backgroundColor: "rgba(0, 0, 0, 0.7)",
+        backgroundColor: "#ffffff",
         padding: "2rem",
         borderRadius: "15px",
-        boxShadow: "0 4px 20px rgba(0,0,0,0.5), 0 0 30px rgba(60,26,107, 0.2)",
-        border: "1px solid rgba(60,26,107, 0.3)"
+        boxShadow: "0 4px 20px #f1f5f9, 0 0 30px #e2e8f0",
+        border: "1px solid #e2e8f0"
       }}>
         <h1 style={{ 
           textAlign: "center", 
-          color: "white", 
+          color: "#1e293b", 
           marginBottom: "2rem",
           fontSize: "2.5rem",
-          textShadow: "0 0 15px rgba(60,26,107, 0.5)"
+          textShadow: "none"
         }}>
           🎯 Generate Your Learning Path
         </h1>
@@ -1771,7 +1771,7 @@ function GeneratePathForm() {
               display: "block",
               marginBottom: "0.5rem",
               fontWeight: "bold",
-              color: "white"
+              color: "#1e293b"
             }}>
               Your Current Skills *
             </label>
@@ -1789,12 +1789,12 @@ function GeneratePathForm() {
                 width: "100%",
                 padding: "12px 16px",
                 borderRadius: "8px",
-                border: validationErrors.skills ? "2px solid #dc3545" : "1px solid rgba(60,26,107, 0.3)",
+                border: validationErrors.skills ? "2px solid #dc3545" : "1px solid #e2e8f0",
                 fontSize: "1rem",
                 transition: "border-color 0.3s ease",
                 boxSizing: "border-box",
-                backgroundColor: "rgba(0, 0, 0, 0.7)",
-                color: "white"
+                backgroundColor: "#ffffff",
+                color: "#1e293b"
               }}
               maxLength={200}
               disabled={loading}
@@ -1804,7 +1804,7 @@ function GeneratePathForm() {
                 {validationErrors.skills}
               </p>
             )}
-            <p style={{ fontSize: "0.8rem", color: "#a0a0a0", margin: "0.5rem 0 0 0" }}>
+            <p style={{ fontSize: "0.8rem", color: "#64748b", margin: "0.5rem 0 0 0" }}>
               {skills.length}/200 characters
             </p>
           </div>
@@ -1814,7 +1814,7 @@ function GeneratePathForm() {
               display: "block",
               marginBottom: "0.5rem",
               fontWeight: "bold",
-              color: "white"
+              color: "#1e293b"
             }}>
               Your Career Goal *
             </label>
@@ -1832,12 +1832,12 @@ function GeneratePathForm() {
                 width: "100%",
                 padding: "12px 16px",
                 borderRadius: "8px",
-                border: validationErrors.goal ? "2px solid #dc3545" : "1px solid rgba(60,26,107, 0.3)",
+                border: validationErrors.goal ? "2px solid #dc3545" : "1px solid #e2e8f0",
                 fontSize: "1rem",
                 transition: "border-color 0.3s ease",
                 boxSizing: "border-box",
-                backgroundColor: "rgba(0, 0, 0, 0.7)",
-                color: "white"
+                backgroundColor: "#ffffff",
+                color: "#1e293b"
               }}
               maxLength={100}
               disabled={loading}
@@ -1847,7 +1847,7 @@ function GeneratePathForm() {
                 {validationErrors.goal}
               </p>
             )}
-            <p style={{ fontSize: "0.8rem", color: "#a0a0a0", margin: "0.5rem 0 0 0" }}>
+            <p style={{ fontSize: "0.8rem", color: "#64748b", margin: "0.5rem 0 0 0" }}>
               {goal.length}/100 characters
             </p>
           </div>
@@ -1860,7 +1860,7 @@ function GeneratePathForm() {
                 flex: "1",
                 minWidth: "200px",
                 padding: "12px 24px",
-                backgroundColor: loading ? "#6c757d" : "#3c1a6b",
+                backgroundColor: loading ? "#6c757d" : "#4f46e5",
                 color: "white",
                 border: "none",
                 borderRadius: "8px",
@@ -1869,7 +1869,7 @@ function GeneratePathForm() {
                 fontWeight: "bold",
                 transition: "background-color 0.3s ease",
                 opacity: (!skills.trim() || !goal.trim()) ? 0.6 : 1,
-                boxShadow: "0 0 15px rgba(60,26,107, 0.3)"
+                boxShadow: "0 1px 2px 0 rgba(0, 0, 0, 0.05)"
               }}
             >
               {loading ? "🔄 Generating..." : "🚀 Generate Path"}
@@ -1882,7 +1882,7 @@ function GeneratePathForm() {
                 style={{
                   padding: "12px 24px",
                   backgroundColor: "#6c757d",
-                  color: "white",
+                  color: "#1e293b",
                   border: "none",
                   borderRadius: "8px",
                   cursor: "pointer",
@@ -1925,9 +1925,9 @@ function GeneratePathForm() {
                 onClick={() => setShowRoadmap(false)}
                 style={{
                   padding: "10px 20px",
-                  backgroundColor: !showRoadmap ? "#3c1a6b" : "rgba(60,26,107, 0.3)",
-                  color: "white",
-                  border: "1px solid rgba(60,26,107, 0.5)",
+                  backgroundColor: !showRoadmap ? "#4f46e5" : "#e2e8f0",
+                  color: "#1e293b",
+                  border: "1px solid #cbd5e1",
                   borderRadius: "8px",
                   cursor: "pointer",
                   fontSize: "1rem",
@@ -1941,9 +1941,9 @@ function GeneratePathForm() {
                 onClick={() => setShowRoadmap(true)}
                 style={{
                   padding: "10px 20px",
-                  backgroundColor: showRoadmap ? "#3c1a6b" : "rgba(60,26,107, 0.3)",
-                  color: "white",
-                  border: "1px solid rgba(60,26,107, 0.5)",
+                  backgroundColor: showRoadmap ? "#4f46e5" : "#e2e8f0",
+                  color: "#1e293b",
+                  border: "1px solid #cbd5e1",
                   borderRadius: "8px",
                   cursor: "pointer",
                   fontSize: "1rem",
@@ -1980,11 +1980,11 @@ function GeneratePathForm() {
         {!loading && !result && !error && (
           <div style={{
             textAlign: "center",
-            color: "#a0a0a0",
+            color: "#64748b",
             padding: "2rem",
-            backgroundColor: "rgba(0, 0, 0, 0.7)",
+            backgroundColor: "#ffffff",
             borderRadius: "10px",
-            border: "2px dashed rgba(60,26,107, 0.3)"
+            border: "2px dashed #e2e8f0"
           }}>
             <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>🎯</div>
             <p style={{ fontSize: "1.1rem", margin: 0 }}>
@@ -2010,11 +2010,11 @@ function NotFound() {
         Page not found
       </p>
       <Link to="/" style={{
-        color: "#3c1a6b",
+        color: "#4f46e5",
         textDecoration: "none",
         fontSize: "1.1rem",
         padding: "0.5rem 1rem",
-        border: "2px solid #3c1a6b",
+        border: "2px solid #4f46e5",
         borderRadius: "6px",
         transition: "all 0.3s ease"
       }}>
@@ -2043,7 +2043,7 @@ function App() {
         <Router>
           <div style={{ 
             minHeight: "100vh", 
-            backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500' viewBox='0 0 500 500'%3E%3Ccircle cx='100' cy='100' r='0.8' fill='%23fff' opacity='0.6' /%3E%3Ccircle cx='400' cy='150' r='0.8' fill='%23fff' opacity='0.9' /%3E%3Ccircle cx='250' cy='400' r='0.8' fill='%23fff' opacity='0.9' /%3E%3C/svg%3E\"), radial-gradient(ellipse at center, #0a0a1a 0%, #0f0a1f 50%, #000000 100%)",
+            backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500' viewBox='0 0 500 500'%3E%3Ccircle cx='100' cy='100' r='0.8' fill='%23fff' opacity='0.6' /%3E%3Ccircle cx='400' cy='150' r='0.8' fill='%23fff' opacity='0.9' /%3E%3Ccircle cx='250' cy='400' r='0.8' fill='%23fff' opacity='0.9' /%3E%3C/svg%3E\"), "#f8fafc"",
             backgroundRepeat: "repeat, no-repeat",
             backgroundSize: "500px 500px, cover"
           }}>
@@ -2067,10 +2067,10 @@ function App() {
                     <footer style={{
                       textAlign: "center",
                       padding: "2rem",
-                      color: "#a0a0a0",
-                      borderTop: "1px solid rgba(60,26,107, 0.3)",
+                      color: "#64748b",
+                      borderTop: "1px solid #e2e8f0",
                       marginTop: "4rem",
-                      backgroundColor: "rgba(0, 0, 0, 0.7)"
+                      backgroundColor: "#ffffff"
                     }}>
                       <p style={{ margin: 0 }}>
                         Using React & Gemini AI

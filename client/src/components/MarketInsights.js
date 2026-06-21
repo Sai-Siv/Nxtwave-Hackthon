@@ -213,11 +213,11 @@ const MarketInsights = ({ goal }) => {
 
   return (
     <div style={{
-      backgroundColor: "rgba(20, 20, 30, 0.9)",
+      backgroundColor: "#ffffff",
       borderRadius: "15px",
       padding: "1.5rem",
       marginTop: "2rem",
-      border: "1px solid rgba(60,26,107, 0.4)",
+      border: "1px solid #e2e8f0",
       boxShadow: "0 4px 20px rgba(0,0,0,0.3)",
       position: "relative",
       overflow: "hidden",
@@ -232,7 +232,7 @@ const MarketInsights = ({ goal }) => {
         left: 0,
         right: 0,
         height: "4px",
-        background: "linear-gradient(90deg, #3c1a6b, #6a4c93, #3c1a6b)",
+        background: "linear-gradient(90deg, #4f46e5, #6a4c93, #4f46e5)",
         borderRadius: "15px 15px 0 0"
       }} />
 
@@ -244,7 +244,7 @@ const MarketInsights = ({ goal }) => {
           marginBottom: "1rem"
         }}>
           <h3 style={{
-            color: "white",
+            color: "#1e293b",
             fontSize: "1.5rem",
             margin: 0,
             fontWeight: "600"
@@ -262,7 +262,7 @@ const MarketInsights = ({ goal }) => {
               fontSize: "0.9rem",
               fontWeight: "bold",
               border: "1px solid rgba(255, 107, 53, 0.5)",
-              boxShadow: "0 0 15px rgba(255, 69, 0, 0.3)",
+              boxShadow: "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
               animation: "glow 2s ease-in-out infinite alternate"
             }}>
               Hot 🔥
@@ -276,7 +276,7 @@ const MarketInsights = ({ goal }) => {
           padding: "1.5rem"
         }}>
           <h4 style={{
-            color: "white",
+            color: "#1e293b",
             fontSize: "1.2rem",
             margin: "0 0 0.5rem 0",
             fontWeight: "500"
@@ -289,14 +289,14 @@ const MarketInsights = ({ goal }) => {
             fontSize: "2.2rem",
             fontWeight: "800",
             margin: "0.8rem 0",
-            textShadow: "0 0 15px rgba(74, 222, 128, 0.4)",
+            textShadow: "none",
             letterSpacing: "-0.5px"
           }}>
             {matchedData.salaryRange}
           </div>
           
           <p style={{
-            color: "#a0a0a0",
+            color: "#64748b",
             fontSize: "0.9rem",
             margin: "0 0 1rem 0"
           }}>
@@ -305,7 +305,7 @@ const MarketInsights = ({ goal }) => {
 
           <div>
             <p style={{
-              color: "white",
+              color: "#1e293b",
               fontSize: "0.95rem",
               fontWeight: "600",
               margin: "0 0 0.5rem 0"
@@ -321,13 +321,13 @@ const MarketInsights = ({ goal }) => {
                 <span
                   key={index}
                   style={{
-                    backgroundColor: "rgba(60,26,107, 0.3)",
+                    backgroundColor: "#e2e8f0",
                     color: "#c9a9ff",
                     padding: "0.4rem 0.8rem",
                     borderRadius: "20px",
                     fontSize: "0.8rem",
                     fontWeight: "500",
-                    border: "1px solid rgba(60,26,107, 0.5)"
+                    border: "1px solid #cbd5e1"
                   }}
                 >
                   {skill}
@@ -343,7 +343,7 @@ const MarketInsights = ({ goal }) => {
           backgroundColor: "rgba(60,26,107, 0.15)",
           borderRadius: "10px",
           border: "1px solid rgba(60,26,107, 0.25)",
-          borderLeft: "4px solid #3c1a6b"
+          borderLeft: "4px solid #4f46e5"
         }}>
           <div style={{
             display: "flex",
@@ -361,7 +361,7 @@ const MarketInsights = ({ goal }) => {
             </span>
           </div>
           <p style={{
-            color: "#a0a0a0",
+            color: "#64748b",
             fontSize: "0.8rem",
             margin: 0,
             textAlign: "center",

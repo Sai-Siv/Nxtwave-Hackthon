@@ -93,7 +93,7 @@ const SignIn = ({ onLogin, onRegister, demoUsers }) => {
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            color: "white",
+            color: "#1e293b",
             fontWeight: "bold",
             fontSize: "28px",
             margin: "0 auto 16px auto",

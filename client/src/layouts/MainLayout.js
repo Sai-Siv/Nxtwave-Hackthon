@@ -50,7 +50,7 @@ const MainLayout = ({ children, currentUser, onLogout }) => {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            color: 'white',
+            color: '#1e293b',
             fontWeight: 'bold',
             fontSize: '18px'
           }}>
@@ -134,7 +134,7 @@ const MainLayout = ({ children, currentUser, onLogout }) => {
               height: '40px',
               borderRadius: '50%',
               backgroundColor: 'var(--primary-indigo)',
-              color: 'white',
+              color: '#1e293b',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',

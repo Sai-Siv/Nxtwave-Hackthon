@@ -110,7 +110,7 @@ const Dashboard = () => {
       <div style={{
         padding: '2rem',
         textAlign: 'center',
-        color: 'white',
+        color: '#1e293b',
         fontSize: '1.2rem'
       }}>
         <div style={{ marginBottom: '1rem' }}>📊</div>
@@ -142,8 +142,8 @@ const Dashboard = () => {
           <button
             onClick={fetchDashboardData}
             style={{
-              backgroundColor: '#3c1a6b',
-              color: 'white',
+              backgroundColor: '#4f46e5',
+              color: '#1e293b',
               border: 'none',
               padding: '0.8rem 1.5rem',
               borderRadius: '8px',
@@ -180,7 +180,7 @@ const Dashboard = () => {
       maxWidth: '1200px',
       margin: '0 auto',
       fontFamily: 'Arial, sans-serif',
-      color: 'white'
+      color: '#1e293b'
     }}>
       {/* Header */}
       <div style={{
@@ -215,11 +215,11 @@ const Dashboard = () => {
       }}>
         {/* Platform Stats */}
         <div style={{
-          backgroundColor: 'rgba(20, 20, 30, 0.9)',
+          backgroundColor: '#ffffff',
           borderRadius: '15px',
           padding: '1.5rem',
-          border: '1px solid rgba(60,26,107, 0.4)',
-          boxShadow: '0 4px 20px rgba(0,0,0,0.3)'
+          border: '1px solid #e2e8f0',
+          boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)'
         }}>
           <h3 style={{
             margin: '0 0 1rem 0',
@@ -256,11 +256,11 @@ const Dashboard = () => {
         {/* User Stats (if available) */}
         {userPaths.length > 0 && (
           <div style={{
-            backgroundColor: 'rgba(20, 20, 30, 0.9)',
+            backgroundColor: '#ffffff',
             borderRadius: '15px',
             padding: '1.5rem',
-            border: '1px solid rgba(60,26,107, 0.4)',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.3)'
+            border: '1px solid #e2e8f0',
+            boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)'
           }}>
             <h3 style={{
               margin: '0 0 1rem 0',
@@ -290,11 +290,11 @@ const Dashboard = () => {
       {/* Popular Skills */}
       {stats?.popularSkills && stats.popularSkills.length > 0 && (
         <div style={{
-          backgroundColor: 'rgba(20, 20, 30, 0.9)',
+          backgroundColor: '#ffffff',
           borderRadius: '15px',
           padding: '1.5rem',
-          border: '1px solid rgba(60,26,107, 0.4)',
-          boxShadow: '0 4px 20px rgba(0,0,0,0.3)',
+          border: '1px solid #e2e8f0',
+          boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)',
           marginBottom: '1.5rem'
         }}>
           <h3 style={{
@@ -345,11 +345,11 @@ const Dashboard = () => {
       {/* Popular Goals */}
       {stats?.popularGoals && stats.popularGoals.length > 0 && (
         <div style={{
-          backgroundColor: 'rgba(20, 20, 30, 0.9)',
+          backgroundColor: '#ffffff',
           borderRadius: '15px',
           padding: '1.5rem',
-          border: '1px solid rgba(60,26,107, 0.4)',
-          boxShadow: '0 4px 20px rgba(0,0,0,0.3)',
+          border: '1px solid #e2e8f0',
+          boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)',
           marginBottom: '1.5rem'
         }}>
           <h3 style={{
@@ -394,11 +394,11 @@ const Dashboard = () => {
       {/* Recent Activity */}
       {stats?.recentPaths && stats.recentPaths.length > 0 && (
         <div style={{
-          backgroundColor: 'rgba(20, 20, 30, 0.9)',
+          backgroundColor: '#ffffff',
           borderRadius: '15px',
           padding: '1.5rem',
-          border: '1px solid rgba(60,26,107, 0.4)',
-          boxShadow: '0 4px 20px rgba(0,0,0,0.3)'
+          border: '1px solid #e2e8f0',
+          boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)'
         }}>
           <h3 style={{
             margin: '0 0 1rem 0',
